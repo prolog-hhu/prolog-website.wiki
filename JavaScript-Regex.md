@@ -1,3 +1,6 @@
+# Testing regular expression
+If you want to formulate a relatively complicated expression, it is best to use a test environment for regular expressions before you enter them directly into our system. This approach minimizes the error rate and simplifies the workflow. A good platform is: [RegEx101](https://regex101.com)
+
 # Regular expression syntax cheatsheet
 src: [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet)
 
